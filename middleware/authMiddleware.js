@@ -1,0 +1,17 @@
+const jwt = require("jsonwebtoken")
+
+function autenticar(req, res, next) {
+  const authHeader = req.headers.authorization
+  if (!authHeader) return res.status(401).json({ error: "Token não fornecido" })
+
+  const [, token] = authHeader.split(" ")
+  try {
+    const decoded = jwt.verify(token, "segredo_jwt")
+    req.usuario = decoded
+    next()
+  } catch (err) {
+    return res.status(401).json({ error: "Token inválido" })
+  }
+}
+
+module.exports = autenticar

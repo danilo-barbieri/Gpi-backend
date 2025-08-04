@@ -1,0 +1,65 @@
+{
+  "agentes": [
+    {
+      "id": 1,
+      "nome": "João Silva",
+      "idJogo": "12345",
+      "cargo": "Sargento",
+      "grupamento": "Alfa",
+      "dataEntrada": "2023-05-10",
+      "dataPromocao": "2024-01-15",
+      "edital": "Edital 01/2023",
+      "foto": "https://url-da-foto.com/joao.jpg",
+      "advertencias": [
+        {
+          "id": 1,
+          "motivo": "Atraso",
+          "data": "2024-02-01",
+          "tipo": "Leve",
+          "duracaoDias": 30,
+          "responsavel": "Comandante"
+        }
+      ]
+    }
+  ],
+
+  "exonerados": [
+    {
+      "id": 1,
+      "agenteId": 1,
+      "nome": "João Silva",
+      "cargo": "Sargento",
+      "grupamento": "Alfa",
+      "dataExoneracao": "2024-06-20",
+      "motivo": "Má conduta",
+      "quemExonerou": "Comandante"
+    }
+  ],
+
+  "usuarios": [
+    {
+      "id": 1,
+      "username": "comandante",
+      "senhaHash": "hash-aqui",
+      "cargo": "Comandante",
+      "permissoes": {
+        "promover": true,
+        "rebaixar": true,
+        "advertir": true,
+        "exonerar": true
+      }
+    },
+    {
+      "id": 2,
+      "username": "soldado1",
+      "senhaHash": "hash-aqui",
+      "cargo": "Soldado",
+      "permissoes": {
+        "promover": false,
+        "rebaixar": false,
+        "advertir": false,
+        "exonerar": false
+      }
+    }
+  ]
+}
